@@ -1,0 +1,248 @@
+{
+  "profile": {
+    "name": "Saravanakumar M",
+    "first": "Saravana",
+    "last": "kumar M",
+    "intro": "MERN stack developer and MCA student who builds apps where people chat, call and get things approved. Available from June 2027.",
+    "email": "saravanakumarsk003@gmail.com",
+    "phone": "+91 82484 84845",
+    "place": "Trichy, Tamil Nadu",
+    "photo": "",
+    "resume": "/files/resume.pdf",
+    "contactTitle": "Hiring for 2027? Let's talk."
+  },
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/sk-saravana03"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/saravanakumar-maheswaran"
+    },
+    {
+      "label": "HackerRank",
+      "url": "https://www.hackerrank.com/profile/saravanakumarsk2"
+    }
+  ],
+  "chat": [
+    {
+      "question": "What do you build?",
+      "answer": "Full-stack web apps with the MERN stack: chat, video calls, role-based dashboards and booking flows."
+    },
+    {
+      "question": "What are you working on?",
+      "answer": "Hive, a college social network for students, staff and alumni."
+    },
+    {
+      "question": "When can you join?",
+      "answer": "From June 2027, after I finish my MCA. I am open to any city."
+    }
+  ],
+  "projects": [
+    {
+      "name": "Hive",
+      "what": "A college social network for students, staff and alumni.",
+      "when": "2026 to present",
+      "color": "a1",
+      "points": [
+        "Real-time chat with typing indicators, reactions and read status",
+        "WebRTC calling and voice channels",
+        "250+ REST API routes and 30 Mongoose models"
+      ],
+      "tech": [
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Socket.IO",
+        "WebRTC"
+      ],
+      "live": "",
+      "code": "",
+      "visible": true
+    },
+    {
+      "name": "Employee ID Cards",
+      "what": "Takes an ID card from request through approval, printing and delivery.",
+      "when": "July 2026",
+      "color": "a2",
+      "points": [
+        "Role-based access for five roles",
+        "AES-256-GCM encryption for phone and ID numbers",
+        "QR codes on cards and visitor passes, CSV bulk import"
+      ],
+      "tech": [
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "JWT",
+        "Tailwind CSS"
+      ],
+      "live": "https://employee-id-frontend.onrender.com/",
+      "code": "https://github.com/sk-saravana03/Employee_Id_card_management",
+      "visible": true
+    },
+    {
+      "name": "Playhive",
+      "what": "A video sharing platform that grew out of my internship app.",
+      "when": "January to March 2025",
+      "color": "a3",
+      "points": [
+        "Video calls with screen sharing",
+        "Five browser games, voice search and Shorts",
+        "Channel subscriptions"
+      ],
+      "tech": [
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Socket.IO",
+        "WebRTC"
+      ],
+      "live": "",
+      "code": "https://github.com/sk-saravana03/playHive",
+      "visible": true
+    },
+    {
+      "name": "Car Rental",
+      "what": "People browse and book cars, and admins manage the fleet.",
+      "when": "2025",
+      "color": "a4",
+      "points": [
+        "Admin car management with image uploads",
+        "Booking, cancellation and history",
+        "Email and SMS notifications"
+      ],
+      "tech": [
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "JWT"
+      ],
+      "live": "",
+      "code": "",
+      "visible": true
+    }
+  ],
+  "skills": [
+    "JavaScript",
+    "React",
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "Socket.IO",
+    "WebRTC",
+    "REST APIs",
+    "JWT",
+    "Tailwind CSS",
+    "SQL",
+    "Java",
+    "Python",
+    "C",
+    "C++",
+    "Git",
+    "Postman",
+    "Render"
+  ],
+  "journey": [
+    {
+      "title": "MCA, PSG College of Arts & Science",
+      "when": "Expected May 2027",
+      "note": "80% so far"
+    },
+    {
+      "title": "BCA, Dr. N.G.P. Arts & Science College",
+      "when": "May 2025",
+      "note": "71%"
+    },
+    {
+      "title": "Web Developer Intern, NullClass",
+      "when": "July to August 2024",
+      "note": "Built a custom video player and a partial WebRTC calling module with screen sharing."
+    }
+  ],
+  "certificates": [
+    {
+      "title": "JavaScript",
+      "by": "HackerRank",
+      "file": "",
+      "verify": ""
+    },
+    {
+      "title": "SQL",
+      "by": "HackerRank",
+      "file": "",
+      "verify": ""
+    },
+    {
+      "title": "Front-End Developer (React)",
+      "by": "HackerRank",
+      "file": "",
+      "verify": ""
+    },
+    {
+      "title": "Python (Basic)",
+      "by": "HackerRank",
+      "file": "",
+      "verify": "https://www.hackerrank.com/certificates/d03076a8d48b"
+    },
+    {
+      "title": "CSS (Basic)",
+      "by": "HackerRank",
+      "file": "",
+      "verify": ""
+    },
+    {
+      "title": "Advanced Python",
+      "by": "Simplilearn",
+      "file": "",
+      "verify": ""
+    },
+    {
+      "title": "MongoDB and AI Fundamentals",
+      "by": "MongoDB",
+      "file": "",
+      "verify": ""
+    }
+  ],
+  "sections": [
+    {
+      "id": "projects",
+      "title": "Projects",
+      "visible": true
+    },
+    {
+      "id": "skills",
+      "title": "Skills",
+      "visible": true
+    },
+    {
+      "id": "journey",
+      "title": "Education and internship",
+      "visible": true
+    },
+    {
+      "id": "certificates",
+      "title": "Certificates",
+      "visible": true
+    },
+    {
+      "id": "contact",
+      "title": "Contact",
+      "visible": true
+    }
+  ],
+  "theme": {
+    "main": "#2b35d8",
+    "ink": "#12133d",
+    "paper": "#f6f7ff",
+    "a1": "#ffc53d",
+    "a2": "#5ee0b0",
+    "a3": "#ff7a66",
+    "a4": "#c9b8ff"
+  }
+}
